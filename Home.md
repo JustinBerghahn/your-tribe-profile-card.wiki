@@ -1,1 +1,1 @@
-![wiki](https://github.com/OftewelJustin/your-tribe-profile-card/assets/31011384/8987d2f5-9f1e-4f07-9d08-b3a120c2f26b)
+![wiki](https://github.com/OftewelJustin/your-tribe-profile-card/assets/31011384/054c480c-647d-4126-8bed-d82c0e5bd4b3)
